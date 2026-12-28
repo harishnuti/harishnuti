@@ -1,0 +1,7 @@
+# Password and key files never belong in the repo
+.env
+.env.*
+!.env.example
+.dev.vars
+*.pem
+*.p12
