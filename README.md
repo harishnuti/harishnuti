@@ -15,14 +15,12 @@ I tend to build with both rigour and curiosity.
 - I am drawn to **privacy-respecting, resilient software**: local-first data where appropriate, clear boundaries around sensitive information, thoughtful error states, and documentation that lets a project be understood long after it was first built.
 - I keep learning through making—especially with Python, TypeScript, data analysis, machine learning, and practical AI systems.
 
-Some of my most substantial work is deliberately private: analytical tools, family learning products, and personal decision-support systems. The public projects below are a small, shareable window into that practice.
+Some of my most substantial work is deliberately private: analytical tools, family learning products, and personal decision-support systems. The public project below is a small, shareable window into that practice.
 
 ## Selected public work
 
 | Project | A glimpse |
 | --- | --- |
-| [Aanya's Science Exam Prep](https://github.com/harishnuti/aanya-science-exam-prep) | A learning application that combines curriculum structure, interactive practice, progress tracking, and playful motivation for a young learner. |
-| [Coffee Portfolio](https://github.com/harishnuti/hari-coffee-portal) | A structured research and data portfolio for specialty-coffee work—an exercise in turning lived experience, field notes, and evolving criteria into a coherent system. |
 | [IBM Data Science Training Work](https://github.com/harishnuti/IBMTestRepo) | Python work developed while building foundations in data science. |
 
 ## Interested in
